@@ -1,0 +1,5 @@
+{
+  "name": "AI Whiteboard Animator",
+  "description": "Create engaging whiteboard-style animation videos with text and AI-generated images. The app animates your content as if it's being drawn by hand, perfect for educational and marketing videos.",
+  "requestFramePermissions": []
+}
